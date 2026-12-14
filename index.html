@@ -525,7 +525,7 @@ h1{font-family:var(--f-display);font-size:clamp(40px, 4.4vw, 68px);font-weight:7
 <script>
 (function(){
 'use strict';
-var N = 36, T = 15, BAC = 14.4;
+var N = 24, T = 12, BAC = 14.4;
 function clamp01(x){ return x < 0 ? 0 : (x > 1 ? 1 : x); }
 function sm(x){ x = clamp01(x); return x * x * (3 - 2 * x); }
 function frac(t, a, b){ return sm((t - a + 1) / (b - a + 1)); }
@@ -561,52 +561,52 @@ var CRIT = {
 };
 
 var DR = [
-  ['P1','GI-01','Plano de Gestão Integrada da Implantação',1,1,21,'MC'],
-  ['P1','GI-02','Cronograma mestre e roadmap (piloto, ondas e caminho crítico)',1,1,21,'BN'],
-  ['P1','GI-03','Matriz de responsabilidades, interfaces e escalonamento',1,1,21,'BN'],
-  ['P1','GI-05','Regras de qualidade, gestão documental e Registro Mestre',1,1,21,'BN'],
-  ['P1','CI-01','Fluxos e pontos de controle nas interfaces e na transição',1,1,21,'MC'],
-  ['P2','PD-01','Plano e critérios de verificação dos BBPs',1,2,21,'RA'],
-  ['P2','PD-02','Verificações dos BBPs frente à Fase 1',2,3,21,'RA'],
-  ['P2','PD-03','Documentos da Fase 1 e padrões EAP, CBS, PEP, medição e RDO',1,3,21,'RA'],
-  ['P2','PD-04','Governança de dados, domínios, donos e direitos de decisão',1,3,21,'CR'],
-  ['P2','PD-05','Taxonomia, dicionário, sistemas mestres e linhagem',1,3,21,'CR'],
-  ['P2','PD-06','Regras, tolerâncias e conciliações da qualidade dos dados',2,4,21,'CR',{ulag:2.2}],
-  ['P3','GI-04','Base integrada RAID e matriz de riscos (item 15)',1,2,29,'BN'],
-  ['P3','GI-06','Reporte integrado de avanço, prontidão e Cost Control',1,2,29,'MC'],
-  ['P3','CI-02','Análise de progresso e capacidade da implementadora',1,2,29,'BN'],
-  ['P3','CI-03','Apontamentos, não conformidades e retestes',2,2,29,'PL'],
-  ['P3','CI-04','Pareceres fundamentados para os marcos',2,2,29,'MC'],
-  ['P4','ORG-01–03','Desenho organizacional, perfis e competências',2,3,0,'JS'],
-  ['P4','GMO-01','Plano de GMO, linha de base e matriz de impactos',2,3,0,'JS'],
-  ['P4','GMO-02.1/.4','Plano de comunicação e rede de multiplicadores',3,3,0,'LP'],
-  ['P4','GMO-03.1/.2','Diagnóstico de capacitação e Trilha de Formação',3,4,0,'JS'],
-  ['P4','GMO-04.1','Critérios e plano de prontidão para go-live',4,4,0,'JS'],
-  ['P5','GMO-02.2/.3/.5','Peças de comunicação e acompanhamento do engajamento',3,5,29,'LP'],
-  ['P5','GMO-03.3–3.6','Formação de multiplicadores e capacitações por função',3,5,29,'JS'],
-  ['P5','GMO-03.7','Plano de EAD e vídeos essenciais de processo',3,5,29,'LP',{ulag:2.6}],
-  ['P5','GMO-04.2/.3','Avaliações e parecer de prontidão organizacional',3,5,29,'JS'],
-  ['P6','TP-01','Estratégia integrada de testes e prontidão',3,4,29,'PL'],
-  ['P6','TP-02','Cobertura e rastreabilidade dos casos de teste',3,4,29,'PL'],
-  ['P6','TP-03','Resultados, defeitos, retestes e critérios de saída',3,4,29,'PL',{ver:1}],
-  ['P6','TP-04','Dossiê integrado de prontidão',3,4,29,'PL'],
-  ['P7','VO-01','Plano e protocolo de implantação assistida',4,6,29,'PL'],
-  ['P7','VO-02','Registros da operação real e ocorrências',4,6,29,'PL',{ver:1}],
-  ['P7','VO-03/04','Verificações operacionais e relatório de estabilização',4,6,29,'PL',{ver:1}],
-  ['P7','VO-05','Lições aprendidas e recomendação para a onda seguinte',4,6,29,'PL'],
-  ['P7','GMO-04.4/.5','Acompanhamento da adoção e avaliação pós-implantação',4,6,29,'JS'],
+  ['P1','GI-01','Plano de Gestão Integrada da Implantação',1,2,20,'MC'],
+  ['P1','GI-02','Cronograma mestre e roadmap (piloto, ondas e caminho crítico)',1,2,20,'BN'],
+  ['P1','GI-03','Matriz de responsabilidades, interfaces e escalonamento',1,2,20,'BN'],
+  ['P1','GI-05','Regras de qualidade, gestão documental e Registro Mestre',1,2,20,'BN'],
+  ['P1','CI-01','Fluxos e pontos de controle nas interfaces e na transição',1,2,20,'MC'],
+  ['P2','PD-01','Plano e critérios de verificação dos BBPs',1,3,20,'RA'],
+  ['P2','PD-02','Verificações dos BBPs frente à Fase 1',2,3,20,'RA'],
+  ['P2','PD-03','Documentos da Fase 1 e padrões EAP, CBS, PEP, medição e RDO',1,3,20,'RA'],
+  ['P2','PD-04','Governança de dados, domínios, donos e direitos de decisão',1,3,20,'CR'],
+  ['P2','PD-05','Taxonomia, dicionário, sistemas mestres e linhagem',1,3,20,'CR'],
+  ['P2','PD-06','Regras, tolerâncias e conciliações da qualidade dos dados',2,5,20,'CR',{ulag:2.2}],
+  ['P3','GI-04','Base integrada RAID e matriz de riscos (item 15)',1,2,24,'BN'],
+  ['P3','GI-06','Reporte integrado de avanço, prontidão e Cost Control',1,2,24,'MC'],
+  ['P3','CI-02','Análise de progresso e capacidade da implementadora',1,2,24,'BN'],
+  ['P3','CI-03','Apontamentos, não conformidades e retestes',3,3,24,'PL'],
+  ['P3','CI-04','Pareceres fundamentados para os marcos',3,3,24,'MC'],
+  ['P4','ORG-01–03','Desenho organizacional, perfis e competências',3,4,0,'JS'],
+  ['P4','GMO-01','Plano de GMO, linha de base e matriz de impactos',3,4,0,'JS'],
+  ['P4','GMO-02.1/.4','Plano de comunicação e rede de multiplicadores',4,4,0,'LP'],
+  ['P4','GMO-03.1/.2','Diagnóstico de capacitação e Trilha de Formação',4,5,0,'JS'],
+  ['P4','GMO-04.1','Critérios e plano de prontidão para go-live',6,6,0,'JS'],
+  ['P5','GMO-02.2/.3/.5','Peças de comunicação e acompanhamento do engajamento',5,8,24,'LP'],
+  ['P5','GMO-03.3–3.6','Formação de multiplicadores e capacitações por função',5,8,24,'JS'],
+  ['P5','GMO-03.7','Plano de EAD e vídeos essenciais de processo',5,8,24,'LP',{ulag:2.6}],
+  ['P5','GMO-04.2/.3','Avaliações e parecer de prontidão organizacional',5,8,24,'JS'],
+  ['P6','TP-01','Estratégia integrada de testes e prontidão',6,8,24,'PL'],
+  ['P6','TP-02','Cobertura e rastreabilidade dos casos de teste',6,8,24,'PL'],
+  ['P6','TP-03','Resultados, defeitos, retestes e critérios de saída',6,8,24,'PL',{ver:1}],
+  ['P6','TP-04','Dossiê integrado de prontidão',6,8,24,'PL'],
+  ['P7','VO-01','Plano e protocolo de implantação assistida',9,12,24,'PL'],
+  ['P7','VO-02','Registros da operação real e ocorrências',9,12,24,'PL',{ver:1}],
+  ['P7','VO-03/04','Verificações operacionais e relatório de estabilização',9,12,24,'PL',{ver:1}],
+  ['P7','VO-05','Lições aprendidas e recomendação para a onda seguinte',9,12,24,'PL'],
+  ['P7','GMO-04.4/.5','Acompanhamento da adoção e avaliação pós-implantação',9,12,24,'JS'],
   ['P8','CC-01','Plano de implantação operacional do Cost Control',1,2,0,'FT'],
-  ['P8','CC-02','Procedimentos de Governança, Monitoramento e Avaliação Independente',2,3,0,'FT'],
-  ['P8','CC-03','Catálogo de indicadores dos cinco eixos',2,4,0,'FT'],
-  ['P8','CC-04','Especificações funcionais dos dashboards e relatórios',3,5,0,'FT'],
-  ['P8','CC-05','Relatórios dos ciclos reais e avaliações independentes',5,6,29,'FT',{ver:1}],
-  ['P8','CC-06','Plano de Evolução Digital',3,6,29,'FT',{cap:0.9,st:'Em andamento'}],
-  ['P9','GMO-05.1/.3','Sustentação da mudança e habilitação dos responsáveis',4,6,29,'JS'],
-  ['P9','TE-01','Governança e sustentação permanentes do modelo',3,6,29,'MC'],
-  ['P9','TE-02','Gestão e transferência do conhecimento',3,6,29,'MC'],
-  ['P9','TE-03','Acervo final, Registro Mestre e As Built',4,6,29,'BN',{ulag:1.4}],
-  ['P9','TE-04','Backlog, pendências e riscos residuais',5,6,29,'BN'],
-  ['P9','TE-05','Relatório de encerramento por ciclo (piloto e ondas)',6,6,0,'MC']
+  ['P8','CC-02','Procedimentos de Governança, Monitoramento e Avaliação Independente',2,4,0,'FT'],
+  ['P8','CC-03','Catálogo de indicadores dos cinco eixos',3,5,0,'FT'],
+  ['P8','CC-04','Especificações funcionais dos dashboards e relatórios',5,7,0,'FT'],
+  ['P8','CC-05','Relatórios dos ciclos reais e avaliações independentes',9,12,24,'FT',{ver:1}],
+  ['P8','CC-06','Plano de Evolução Digital',6,10,24,'FT',{cap:0.9,st:'Em andamento'}],
+  ['P9','GMO-05.1/.3','Sustentação da mudança e habilitação dos responsáveis',9,12,24,'JS'],
+  ['P9','TE-01','Governança e sustentação permanentes do modelo',8,12,24,'MC'],
+  ['P9','TE-02','Gestão e transferência do conhecimento',8,12,24,'MC'],
+  ['P9','TE-03','Acervo final, Registro Mestre e As Built',10,12,24,'BN',{ulag:1.4}],
+  ['P9','TE-04','Backlog, pendências e riscos residuais',11,12,24,'BN'],
+  ['P9','TE-05','Relatório de encerramento por ciclo (piloto e ondas)',12,12,0,'MC']
 ];
 
 var PE = {
@@ -638,38 +638,36 @@ var EXTC = { docx:'#1E49E2', xlsx:'#16794C', pdf:'#C8233F', pptx:'#B4510F', mp4:
 
 var PH = [
   { id:'F1', n:'Mobilização integrada', a:1, b:1, c:'#1D1D1F' },
-  { id:'F2', n:'Desenho funcional, técnico e de dados', a:1, b:3, c:'#0071E3' },
-  { id:'F2A', n:'Validação do modelo operacional', a:2, b:4, c:'#0071E3' },
-  { id:'F3', n:'Construção e preparação', a:3, b:5, c:'#5E5CE6' },
-  { id:'F4', n:'Testes e prontidão do piloto', a:4, b:5, c:'#5E5CE6' },
-  { id:'F5', n:'Go-live do piloto', a:6, b:6, c:'#FF375F' },
-  { id:'F6', n:'Estabilização do piloto', a:6, b:9, c:'#30B0C7' },
-  { id:'F7·1', n:'Expansão · Onda 1 (5 unidades)', a:7, b:20, c:'#0071E3', lag:0.8 },
-  { id:'F7·2', n:'Expansão · Onda 2 (6 unidades)', a:21, b:30, c:'#5AC8FA' },
-  { id:'F8', n:'Transição e encerramento', a:28, b:30, c:'#8E8E93' }
+  { id:'F2', n:'Mapeamento de processos e desenho', a:1, b:3, c:'#0071E3' },
+  { id:'F2A', n:'Validação do modelo operacional', a:3, b:4, c:'#0071E3' },
+  { id:'F3', n:'Construção e preparação do piloto', a:4, b:7, c:'#5E5CE6' },
+  { id:'F4', n:'Testes e prontidão do piloto', a:7, b:8, c:'#5E5CE6' },
+  { id:'F5', n:'Go-live do piloto + CSC', a:9, b:9, c:'#FF375F' },
+  { id:'F6', n:'Estabilização do piloto + CSC', a:9, b:12, c:'#30B0C7', lag:0.7 },
+  { id:'F7·FT', n:'Fasttrack · 1 unidade + CSC', a:13, b:15, c:'#0071E3' },
+  { id:'F7·TB', n:'Tombamento · 10 unidades + CSC', a:16, b:24, c:'#5AC8FA' },
+  { id:'F8', n:'Transição e encerramento', a:23, b:24, c:'#8E8E93' }
 ];
 var EIS = [
   { id:'EI0', m:0, n:'Autorização formal de início e mobilização', s:'done' },
   { id:'EI1', m:1, n:'Conclusão da mobilização integrada', s:'done' },
-  { id:'EI2', m:3, n:'Aprovação do desenho funcional, técnico e de dados', s:'done' },
-  { id:'EI3', m:3.5, n:'Prontidão para testes integrados', s:'done' },
+  { id:'EI2', m:3, n:'Processos mapeados e desenho funcional, técnico e de dados aprovado', s:'done' },
   { id:'EI2A', m:4, n:'Validação e aprovação do modelo operacional', s:'done' },
-  { id:'EI4', m:5, n:'Prontidão para go-live do piloto', s:'done' },
-  { id:'EI5', m:9, n:'Aceite da estabilização do piloto e decisão de expansão', s:'done' },
-  { id:'EI6·L1', m:10, n:'Liberação formal da Onda 1', s:'done' },
-  { id:'EI6·A1', m:20, n:'Aceite da estabilização da Onda 1', s:'next' },
-  { id:'EI6·L2', m:21, n:'Liberação formal da Onda 2', s:'plan' },
-  { id:'EI6·A2', m:30, n:'Aceite da estabilização da Onda 2', s:'plan' },
-  { id:'EI7', m:30, n:'Encerramento e transição para a operação permanente', s:'plan' }
+  { id:'EI3', m:7, n:'Prontidão para testes integrados do piloto', s:'done' },
+  { id:'EI4', m:8, n:'Prontidão para go-live do piloto + CSC', s:'done' },
+  { id:'EI5', m:12, n:'Aceite da estabilização do piloto e liberação do fasttrack', s:'next' },
+  { id:'EI6·FT', m:15, n:'Aceite do fasttrack e liberação do tombamento', s:'plan' },
+  { id:'EI6·TB', m:23, n:'Aceite da estabilização das 10 unidades do tombamento', s:'plan' },
+  { id:'EI7', m:24, n:'Encerramento e transição para a operação permanente', s:'plan' }
 ];
 var EIC = { done:'#34C759', next:'#FF9F0A', plan:'#0071E3' };
 var WAVES = [
-  { lab:'Piloto · 1 unidade', a:1, b:6, bg:'#1D1D1F', fg:'#FFFFFF', lt:'var(--band)' },
-  { lab:'Onda 1 · 5 unidades', a:7, b:20, bg:'#0071E3', fg:'#FFFFFF', lt:'var(--band-2)' },
-  { lab:'Onda 2 · 6 unidades', a:21, b:30, bg:'#5AC8FA', fg:'#00243F', lt:'var(--band)' },
-  { lab:'Margem até o limite (M36) · CSC conforme plano', a:31, b:36, bg:'#E8E8ED', fg:'#1D1D1F', lt:'repeating-linear-gradient(135deg, var(--band) 0 6px, transparent 6px 12px)' }
+  { lab:'Processos · mapeamento', a:1, b:3, bg:'#1D1D1F', fg:'#FFFFFF', lt:'var(--band-2)' },
+  { lab:'Piloto · 1 unidade + CSC', a:4, b:12, bg:'#0071E3', fg:'#FFFFFF', lt:'var(--band)' },
+  { lab:'Fasttrack · 1 unidade + CSC', a:13, b:15, bg:'#5E5CE6', fg:'#FFFFFF', lt:'var(--band-2)' },
+  { lab:'Tombamento · 10 unidades + CSC', a:16, b:24, bg:'#5AC8FA', fg:'#00243F', lt:'var(--band)' }
 ];
-var AREAS = [{ id:'ALL', lab:'Todas as áreas' }, { id:'PIL', lab:'Piloto · 1 unidade' }, { id:'O1', lab:'Onda 1 · 5 unidades' }, { id:'O2', lab:'Onda 2 · 6 unidades' }];
+var AREAS = [{ id:'ALL', lab:'Todas as etapas' }, { id:'PRC', lab:'Processos · mapeamento' }, { id:'PIL', lab:'Piloto · 1 unidade + CSC' }, { id:'FT', lab:'Fasttrack · 1 unidade + CSC' }, { id:'TB', lab:'Tombamento · 10 unidades + CSC' }];
 var RISKS = [
   ['R03',4,5,'Dados insuficientes ou inconsistentes','P2 · P8','Regras de qualidade e conciliação (PD-06) com donos de dados; go-live condicionado à conciliação.','CR','Em tratamento'],
   ['R02',4,4,'Falhas nas interfaces entre as partes','P1','Matriz de interfaces (GI-03 e CI-01) com responsável por interface e rito semanal.','BN','Em tratamento'],
@@ -682,25 +680,29 @@ var RISKS = [
 ];
 var BILL = [
   { id:'EI1', n:'Conclusão da mobilização integrada', m:1, p:8, pm:1 },
-  { id:'EI2', n:'Aprovação do desenho funcional, técnico e de dados', m:3, p:10, pm:3 },
-  { id:'EI3', n:'Prontidão para testes integrados', m:4, p:5, pm:4 },
+  { id:'EI2', n:'Processos mapeados e desenho aprovado', m:3, p:10, pm:3 },
   { id:'EI2A', n:'Validação do modelo operacional', m:4, p:7, pm:5 },
-  { id:'EI4', n:'Prontidão para go-live do piloto', m:5, p:10, pm:6 },
-  { id:'EI5', n:'Aceite da estabilização do piloto', m:9, p:10, pm:10 },
-  { id:'EI6 · Onda 1', n:'Aceite da estabilização da Onda 1', m:20, p:15 },
-  { id:'EI6 · Onda 2', n:'Aceite da estabilização da Onda 2', m:30, p:15 },
-  { id:'EI7', n:'Encerramento e transição', m:30, p:10 }
+  { id:'EI3', n:'Prontidão para testes integrados', m:7, p:5, pm:7 },
+  { id:'EI4', n:'Prontidão para go-live do piloto + CSC', m:8, p:10, pm:9 },
+  { id:'EI5', n:'Aceite da estabilização do piloto', m:12, p:10 },
+  { id:'EI6 · Fasttrack', n:'Aceite do fasttrack (1 unidade + CSC)', m:15, p:10 },
+  { id:'EI6 · Tombamento', n:'Aceite do tombamento (10 unidades + CSC)', m:23, p:20 },
+  { id:'EI7', n:'Encerramento e transição', m:24, p:10 }
 ];
 var MONTHLY_P = 10;
 
 /* ---------- model ---------- */
 function mkSegs(d){
-  var s = [{ k:'main', first:true, area:'PIL', a:d.ms, b:d.me, w:d.me - d.ms + 1 }];
-  if (d.code === 'TE-05'){ s.push({ k:'main', area:'O1', a:19, b:20, w:2, lab:'Relatório · Onda 1' }); s.push({ k:'main', area:'O2', a:28, b:29, w:2, lab:'Relatório · Onda 2' }); }
+  var W = [['PRC',1,3],['PIL',4,12],['FT',13,15],['TB',16,24]];
+  var areaOf = function(m){ for (var i = 0; i < W.length; i++) if (m <= W[i][2]) return W[i][0]; return 'TB'; };
+  var LAB = { PRC:'processos', PIL:'piloto', FT:'fasttrack', TB:'tombamento' };
+  var s = [{ k:'main', first:true, area:areaOf(d.me), a:d.ms, b:d.me, w:d.me - d.ms + 1 }];
+  if (d.code === 'TE-05'){ s.push({ k:'main', area:'FT', a:15, b:15, w:1, lab:'Relatório · fasttrack' }); s.push({ k:'main', area:'TB', a:23, b:24, w:2, lab:'Relatório · tombamento' }); }
   if (d.ue){
-    var a1 = d.me + 1, b1 = Math.min(d.ue, 20);
-    if (b1 >= a1) s.push({ k:'upd', area:'O1', a:a1, b:b1, w:(b1 - a1 + 1) * 0.9, lab:'Atualização · piloto e Onda 1' });
-    if (d.ue > 20) s.push({ k:'upd', area:'O2', a:21, b:d.ue, w:(d.ue - 20) * 0.9, lab:'Atualização · Onda 2' });
+    W.forEach(function(w){
+      var a1 = Math.max(d.me + 1, w[1]), b1 = Math.min(d.ue, w[2]);
+      if (b1 >= a1) s.push({ k:'upd', area:w[0], a:a1, b:b1, w:(b1 - a1 + 1) * 0.9, lab:'Atualização · ' + LAB[w[0]] });
+    });
   }
   return s;
 }
@@ -715,10 +717,11 @@ function segFc(d, s, t){
 }
 function mkKids(d){
   var k = [], cap = d.cap;
-  var stE = cap ? (d.status === 'Atrasado' ? 'Atrasado' : (d.status === 'Em andamento' ? 'Em andamento' : 'Concluído')) : 'Concluído';
-  var stV = cap ? (d.status === 'Em verificação' ? 'Em verificação' : 'Não iniciado') : 'Concluído';
-  var stA = cap ? 'Não iniciado' : 'Concluído';
-  k.push({ name:'Elaboração', a:d.ms, b:d.me, st:stE, pct:cap ? Math.round(cap * 100) : 100, own:d.own });
+  var open = cap || d.me >= T;
+  var stE = cap ? (d.status === 'Atrasado' ? 'Atrasado' : (d.status === 'Em andamento' ? 'Em andamento' : 'Concluído')) : (d.me >= T ? 'Em andamento' : 'Concluído');
+  var stV = open ? (d.ver ? 'Em verificação' : 'Não iniciado') : 'Concluído';
+  var stA = open ? 'Não iniciado' : 'Concluído';
+  k.push({ name:'Elaboração', a:d.ms, b:d.me, st:stE, pct:cap ? Math.round(cap * 100) : Math.round(100 * segReal(d, d.segs[0], T)), own:d.own });
   k.push({ name:'Verificação de qualidade KPMG', a:d.me, b:d.me, st:stV, pct:stV === 'Concluído' ? 100 : (stV === 'Em verificação' ? 50 : 0), own:d.own });
   k.push({ name:'Aceite Cliente', a:d.me, b:d.me, st:stA, pct:stA === 'Concluído' ? 100 : 0, ms:true, own:'RM' });
   d.segs.forEach(function(s){
@@ -734,7 +737,8 @@ var DEL = DR.map(function(x, i){
   var d = { i:i, pk:x[0], code:x[1], name:x[2], ms:x[3], me:x[4], ue:x[5], own:x[6], st:o.st || null, cap:o.cap || 0, ulag:o.ulag || 0.4, ver:!!o.ver };
   d.segs = mkSegs(d);
   var active = d.segs.some(function(s){ return !s.first && s.a <= T && s.b >= T; });
-  d.status = d.st || (active ? (d.ulag >= 2 ? 'Atrasado' : (d.ver ? 'Em verificação' : 'Em atualização')) : 'Aceito');
+  d.updActive = active;
+  d.status = d.st || (d.me >= T ? (d.ver ? 'Em verificação' : 'Em andamento') : (active ? (d.ulag >= 2 ? 'Atrasado' : (d.ver ? 'Em verificação' : 'Em atualização')) : 'Aceito'));
   d.end = Math.max(d.me, d.ue || 0, d.code === 'TE-05' ? 29 : 0);
   var W = 0, p = 0, r = 0;
   d.segs.forEach(function(s){ W += s.w; p += s.w * frac(T, s.a, s.b); r += s.w * segReal(d, s, T); });
@@ -770,12 +774,12 @@ var EV = [];
 DEL.forEach(function(d){
   var ext = d.code === 'GMO-03.7' ? 'mp4' : (d.code === 'GI-02' ? 'xer' : EXTP[d.pk]);
   var base = d.code.replace(/[^A-Za-z0-9.-]/g, '-') + '_' + slug(d.name);
-  var st1 = d.cap ? 'Em verificação' : 'Aceito';
+  var st1 = d.cap ? 'Em verificação' : (d.me >= T ? (d.ver ? 'Em verificação' : 'Em elaboração') : 'Aceito');
   EV.push({ code:d.code, pk:d.pk, file:base + (st1 === 'Aceito' ? '_v2.' : '_v1.') + ext, own:d.own, m:'M' + d.me, mo:d.me, st:st1, size:f1(0.3 + rnd() * 4.5) + ' MB' });
-  if (d.status !== 'Aceito' && !d.cap){
+  if (d.updActive && !d.cap && d.me < T){
     [T - 2, T - 1, T].forEach(function(m, j){
       var st = j === 0 ? 'Aceito' : (j === 1 ? (d.i % 5 === 0 || d.status === 'Atrasado' ? 'Com ressalvas' : 'Aceito') : (d.status === 'Atrasado' ? 'Em elaboração' : (d.ver || d.i % 2 === 0 ? 'Em verificação' : null)));
-      if (st) EV.push({ code:d.code, pk:d.pk, file:base + '_Onda1_M' + m + '.' + ext, own:d.own, m:'M' + m, mo:m, st:st, size:f1(0.3 + rnd() * 3) + ' MB' });
+      if (st) EV.push({ code:d.code, pk:d.pk, file:base + '_atualizacao_M' + m + '.' + ext, own:d.own, m:'M' + m, mo:m, st:st, size:f1(0.3 + rnd() * 3) + ' MB' });
     });
   }
 });
@@ -817,7 +821,7 @@ function gridOf(ticks, ymax){ return ticks.map(function(v){ return 'M0 ' + (300 
 function axes(ticks, ymax, fmt){
   var h = '';
   ticks.forEach(function(v){ h += '<span class="ylab num" style="top:' + ((300 - v / ymax * 300) / 3).toFixed(2) + '%">' + (fmt ? fmt(v) : v + '%') + '</span>'; });
-  [1, 6, 12, 18, 24, 30, 36].forEach(function(m){ h += '<span class="xlab" style="left:' + (X(m) / 10).toFixed(2) + '%">M' + m + '</span>'; });
+  [1, 3, 6, 9, 12, 15, 18, 21, 24].forEach(function(m){ h += '<span class="xlab" style="left:' + (X(m) / 10).toFixed(2) + '%">M' + m + '</span>'; });
   return h;
 }
 function bandsHTML(){ return WAVES.map(function(w){ return '<div class="band" style="left:' + (X(w.a - 1) / 10).toFixed(2) + '%;width:' + ((X(w.b) - X(w.a - 1)) / 10).toFixed(2) + '%;background:' + w.lt + '"><span>' + (w.a > 30 ? 'Limite' : w.lab.split(' · ')[0]) + '</span></div>'; }).join(''); }
@@ -868,7 +872,7 @@ function renderShell(){
   document.getElementById('pknav').innerHTML = PK.map(function(p){ return '<button class="pkn" data-act="gopk" data-arg="' + p.id + '"><span class="dot" style="--c:' + p.c + '"></span><span class="trunc">' + p.id + ' · ' + p.short + '</span></button>'; }).join('');
   document.getElementById('eyebrow').textContent = 'Programa CAPEX · ' + cur.eb.split(' · ').slice(1).join(' · ');
   document.getElementById('title').textContent = cur.t;
-  document.getElementById('stag').textContent = 'Status: M' + T + ' de 36 · Onda 1 em estabilização';
+  document.getElementById('stag').textContent = 'Status: M' + T + ' de 24 · piloto em estabilização';
   document.getElementById('team').innerHTML = ['MC','RA','JS','PL','FT'].map(av).join('') + '<span class="small muted" style="margin-left:6px">+7</span>';
 }
 
@@ -882,16 +886,16 @@ function vOverview(){
   var kp = [
     ['Avanço físico', f1(rNow) + '%', 'Previsto ' + f1(pNow) + '% · ' + gapTxt(rNow, pNow), tcol(rNow, pNow)],
     ['Índice de prazo · SPI', f1(SPI, 2), 'Valor agregado ÷ planejado', ratioCol(SPI)],
-    ['Entregáveis concluídos', nAcc + '/' + DEL.length, nUpd + ' em atualização nas ondas · ' + nVer + ' em verificação', 'var(--good)'],
+    ['Entregáveis concluídos', nAcc + '/' + DEL.length, nUpd + ' em atualização · ' + nVer + ' em verificação', 'var(--good)'],
     ['Entregáveis atrasados', String(late.length), late.map(function(d){ return d.code; }).join(' e '), 'var(--bad)'],
     ['Evidências a verificar', String(evVer), 'de ' + ev.length + ' arquivos no repositório', '#7213EA'],
-    ['Próximo marco', 'EI6 · M20', 'Aceite da estabilização da Onda 1', 'var(--warn)']
+    ['Próximo marco', 'EI5 · M12', 'Aceite da estabilização do piloto', 'var(--warn)']
   ];
   var h = '<div class="kpis">' + kp.map(function(k){ return '<div class="card kpi stripe" style="--c:' + k[3] + '"><span class="l">' + k[0] + '</span><span class="v num">' + k[1] + '</span><span class="s">' + k[2] + '</span></div>'; }).join('') + '</div>';
 
   // roadmap
   var X36 = function(m){ return (m / N * 100).toFixed(3); };
-  var rm = '<div class="card pad"><div class="chead"><h2 class="ct">Roadmap da implantação · fases e marcos (EI)</h2><span class="small muted">Prazo desejável 30 meses · limite contratual 36 meses · status em M' + T + '</span></div><div class="xs"><div class="gwrap" style="--lw:300px">';
+  var rm = '<div class="card pad"><div class="chead"><h2 class="ct">Roadmap da implantação · fases e marcos (EI)</h2><span class="small muted">Prazo de 24 meses · status em M' + T + '</span></div><div class="xs"><div class="gwrap" style="--lw:300px">';
   rm += '<div class="grow" style="border-bottom:0"><div class="glab small muted" style="border-right:0">Janela</div><div style="position:relative;min-height:30px">' + WAVES.map(function(w){ return '<div class="wv" style="left:' + X36(w.a - 1) + '%;width:' + ((w.b - w.a + 1) / N * 100).toFixed(3) + '%;background:' + w.bg + ';color:' + w.fg + '">' + w.lab + '</div>'; }).join('') + '</div></div>';
   rm += '<div class="grow" style="min-height:24px"><div class="glab" style="border-right:0"></div><div class="mth">' + Array.from({ length:N }, function(_, i){ return '<div class="' + (i + 1 === T + 1 ? 'now' : '') + '">' + ((i + 1) % 3 === 0 || i === 0 ? 'M' + (i + 1) : '') + '</div>'; }).join('') + '</div></div>';
   PH.forEach(function(p){
@@ -902,7 +906,7 @@ function vOverview(){
       '<span class="gtxt num" style="left:' + X36(p.b) + '%">' + txt + '</span><div class="gtoday" style="left:' + X36(T) + '%"></div></div></div>';
   });
   rm += '<div class="grow" style="min-height:60px;border-bottom:0"><div class="glab"><span class="tag warn" style="min-width:46px;justify-content:center">EI</span><span>Marcos de implantação</span></div><div class="gtrack" style="background-size:' + (100 / N).toFixed(4) + '% 100%">' +
-    EIS.map(function(e, i){ return '<div class="gdia" style="--c:' + EIC[e.s] + ';left:' + X36(e.m) + '%;top:22px" title="' + e.id + ' · ' + esc(e.n) + ' · M' + e.m + '"></div><span class="eil" style="left:' + X36(e.m) + '%;top:' + (i % 2 ? 36 : 2) + 'px' + (e.m === 0 ? ';transform:none' : '') + '">' + e.id + '</span>'; }).join('') +
+    EIS.map(function(e, i){ return '<div class="gdia" style="--c:' + EIC[e.s] + ';left:' + X36(e.m) + '%;top:22px" title="' + e.id + ' · ' + esc(e.n) + ' · M' + e.m + '"></div><span class="eil" style="left:' + X36(e.m) + '%;top:' + (i % 2 ? 36 : 2) + 'px' + (e.m === 0 ? ';transform:none' : (e.m >= N ? ';transform:translateX(-100%)' : '')) + '">' + e.id + '</span>'; }).join('') +
     '<div class="gtoday" style="left:' + X36(T) + '%"></div></div></div>';
   rm += '</div></div><div class="legs"><span class="leg"><span class="gdia s" style="--c:#34C759"></span>Marco aceito</span><span class="leg"><span class="gdia s" style="--c:#FF9F0A"></span>Próximo marco</span><span class="leg"><span class="gdia s" style="--c:#0071E3"></span>Planejado</span><span class="leg"><i class="dash" style="--c:var(--today)"></i>Hoje (M' + T + ')</span></div></div>';
 
@@ -915,11 +919,11 @@ function vOverview(){
   }).join('') + '</div></div>';
 
   var A = [
-    ['Marco', ['#FFE9CC','#7A4B00'], 'EI6 · Aceite da estabilização da Onda 1', 'Relatórios VO-03/04 por unidade em verificação · 2 de 5 unidades com pendências', 'M20', 'VO-03/04'],
-    ['Atrasado', ['#FCE1E5','#8E1830'], 'PD-06 · Conciliações da Onda 1', 'Conciliação dos contratos em andamento pendente em 2 unidades', 'M' + T, 'PD-06'],
-    ['Atrasado', ['#FCE1E5','#8E1830'], 'GMO-03.7 · Vídeos de processo da Onda 1', 'Lote da Onda 1 aguardando validação de conteúdo', 'M14', 'GMO-03.7'],
-    ['Risco crítico', ['#F7D0D6','#7A0F22'], 'R03 · Dados insuficientes ou inconsistentes', 'P×I 20 · afeta a conciliação PD-06 e o aceite da Onda 1', 'GI-04', 'GI-04'],
-    ['Decisão', ['#DCE8FF','#00338D'], 'EI6 · Liberação formal da Onda 2', 'Fórum executivo de M20 · dossiê de prontidão TP-04 em preparação', 'M21', 'TP-04'],
+    ['Marco', ['#FFE9CC','#7A4B00'], 'EI5 · Aceite da estabilização do piloto', 'Relatório VO-03/04 em verificação · autonomia do piloto ainda não demonstrada', 'M12', 'VO-03/04'],
+    ['Atrasado', ['#FCE1E5','#8E1830'], 'PD-06 · Conciliações do piloto', 'Conciliação dos contratos em andamento pendente em 2 frentes do CSC', 'M' + T, 'PD-06'],
+    ['Atrasado', ['#FCE1E5','#8E1830'], 'GMO-03.7 · Vídeos de processo', 'Lote do piloto aguardando validação de conteúdo', 'M11', 'GMO-03.7'],
+    ['Risco crítico', ['#F7D0D6','#7A0F22'], 'R03 · Dados insuficientes ou inconsistentes', 'P×I 20 · afeta a conciliação PD-06 e o aceite do piloto', 'GI-04', 'GI-04'],
+    ['Decisão', ['#DCE8FF','#00338D'], 'Liberação do fasttrack (1 unidade + CSC)', 'Fórum executivo de M12 decide o início do fasttrack em M13', 'M13', 'TP-04'],
     ['Evidência', ['#EEE3FD','#4A0CA0'], evVer + ' arquivos aguardando verificação', 'Prazo de verificação KPMG: 5 dias úteis', 'M' + T, null]
   ];
   var al = '<div class="card pad s3"><h2 class="ct">Alertas e próximos marcos</h2><div>' + A.map(function(a){
@@ -942,7 +946,7 @@ function vOverview(){
     rows.map(function(r){ return '<div style="display:flex;flex-direction:column;justify-content:center;font-size:13px;font-weight:700">' + r[0] + '<span class="small muted" style="font-weight:400">' + r[1] + '</span></div>' + r[2].map(cell).join(''); }).join('') +
     '</div></div><div class="legs small"><span class="leg"><span class="dot" style="--c:var(--h4);border-radius:2px"></span>Concluída</span><span class="leg"><span class="dot" style="--c:var(--h2);border-radius:2px"></span>Em curso</span><span class="leg"><span class="dot" style="--c:var(--h0);border-radius:2px"></span>Não iniciada</span><span class="leg"><span class="dot" style="--c:var(--hinh);border-radius:2px"></span>Herdada do piloto (padrões e modelo)</span></div></div>';
 
-  var ar = '<div class="card pad s12"><div class="chead"><h2 class="ct">Curva S por área</h2><span class="small muted">real / previsto em M' + T + '</span></div><div class="mults" style="grid-template-columns:repeat(3,minmax(0,1fr))">' + AREAS.slice(1).map(function(a){
+  var ar = '<div class="card pad s12"><div class="chead"><h2 class="ct">Curva S por área</h2><span class="small muted">real / previsto em M' + T + '</span></div><div class="mults" style="grid-template-columns:repeat(auto-fill,minmax(180px,1fr))">' + AREAS.slice(1).map(function(a){
     var c = C['ALL|' + a.id];
     return '<button class="mcard" data-act="scA" data-arg="' + a.id + '"><span class="trunc" style="font-weight:700;font-size:13px">' + a.lab + '</span>' + miniPlot(c) + '<span class="small num" style="display:flex;justify-content:space-between"><span class="muted">real / prev.</span><b style="color:' + tcol(c.real[T], c.plan[T]) + '">' + Math.round(c.real[T]) + '% / ' + Math.round(c.plan[T]) + '%</b></span></button>';
   }).join('') + '</div></div>';
@@ -956,7 +960,7 @@ function vBoard(){
   var h = '<div class="card bar-tools">' +
     '<div class="seg" role="group" aria-label="Visualização"><button data-act="mode" data-arg="table" aria-pressed="' + !isG + '">Tabela</button><button data-act="mode" data-arg="gantt" aria-pressed="' + isG + '">Gantt</button></div>' +
     '<div class="seg" role="group" aria-label="Nível de detalhe">' + [[1,'Nível 1 · Pacotes'],[2,'Nível 2 · Entregáveis'],[3,'Nível 3 · Atividades']].map(function(l){ return '<button data-act="lvl" data-arg="' + l[0] + '" aria-pressed="' + (S.lvl === l[0]) + '">' + l[1] + '</button>'; }).join('') + '</div>' +
-    (isG ? '<div class="seg" role="group" aria-label="Janela de tempo">' + [['all','Programa M1–M36'],['pil','Piloto M1–M12'],['ondas','Ondas M7–M30']].map(function(z){ return '<button data-act="zoom" data-arg="' + z[0] + '" aria-pressed="' + (S.zoom === z[0]) + '">' + z[1] + '</button>'; }).join('') + '</div>' : '') +
+    (isG ? '<div class="seg" role="group" aria-label="Janela de tempo">' + [['all','Programa M1–M24'],['pil','Processos e piloto M1–M12'],['ondas','Fasttrack e tombamento M13–M24']].map(function(z){ return '<button data-act="zoom" data-arg="' + z[0] + '" aria-pressed="' + (S.zoom === z[0]) + '">' + z[1] + '</button>'; }).join('') + '</div>' : '') +
     '<label class="qbox">' + ic('M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4', 'sm') + '<input id="q" type="search" value="' + esc(S.q) + '" placeholder="Buscar código ou entregável" aria-label="Buscar entregável"></label>' +
     '<span class="small muted" id="bsum" style="margin-left:auto"></span></div>' +
     '<div class="chips"><span class="lab">Frente</span>' + [{ id:'ALL', lab:'Todas', c:'#9AA6BF' }].concat(PK.map(function(p){ return { id:p.id, lab:p.id + ' · ' + p.short, c:p.c }; })).map(function(c){ return '<button class="chip" data-act="fpk" data-arg="' + c.id + '" aria-pressed="' + (S.fPk === c.id) + '"><span class="dot" style="--c:' + c.c + '"></span>' + c.lab + '</button>'; }).join('') + '</div>' +
@@ -1012,16 +1016,16 @@ function table(groups, cnt){
   '<div class="legs small" style="margin-top:4px">' + STORD.map(function(k){ return '<span class="leg"><span class="dot" style="--c:' + ST[k][1] + '"></span>' + k + '</span>'; }).join('') + '</div>';
 }
 function gantt(groups){
-  var Z = { all:[1,36], pil:[1,12], ondas:[7,30] }[S.zoom], ws = Z[0], we = Z[1], nW = we - ws + 1;
+  var Z = { all:[1,24], pil:[1,12], ondas:[13,24] }[S.zoom], ws = Z[0], we = Z[1], nW = we - ws + 1;
   var pos = function(a){ return ((a - ws) / nW * 100).toFixed(3); };
   var clip = function(a, b){ if (b < ws || a > we) return null; var aa = Math.max(a, ws), bb = Math.min(b, we); return 'left:' + pos(aa) + '%;width:' + ((bb - aa + 1) / nW * 100).toFixed(3) + '%'; };
   var bgs = 'background-size:' + (100 / nW).toFixed(4) + '% 100%';
   var td = (T >= ws - 1 && T <= we) ? '<div class="gtoday" style="left:' + pos(T + 1) + '%"></div>' : '';
   var h = '<div class="ghint">' + ic('M12 5v14M5 12h14', 'sm') + '<span>Expanda um entregável (›) e use <b>+ Nova atividade</b>, ou clique na linha do tempo do entregável para criar uma atividade naquele mês. Cada atividade nova aceita subatividades.</span></div><div class="card xs"><div class="gwrap" style="min-width:' + (S.sel ? 980 : 1240) + 'px">';
-  h += '<div class="grow"><div class="glab small muted" style="font-weight:700;text-transform:uppercase;letter-spacing:.07em">Onda / janela</div><div style="position:relative;min-height:30px;overflow:hidden">' + WAVES.map(function(w){ var cl = clip(w.a, w.b); return cl ? '<div class="wv" style="' + cl + ';background:' + w.bg + ';color:' + w.fg + '">' + w.lab + '</div>' : ''; }).join('') + '</div></div>';
+  h += '<div class="grow"><div class="glab small muted" style="font-weight:700;text-transform:uppercase;letter-spacing:.07em">Etapa / janela</div><div style="position:relative;min-height:30px;overflow:hidden">' + WAVES.map(function(w){ var cl = clip(w.a, w.b); return cl ? '<div class="wv" style="' + cl + ';background:' + w.bg + ';color:' + w.fg + '">' + w.lab + '</div>' : ''; }).join('') + '</div></div>';
   h += '<div class="grow" style="min-height:26px"><div class="glab small muted" style="font-weight:700;text-transform:uppercase;letter-spacing:.07em">Pacote / entregável / atividade</div><div class="mth">' + Array.from({ length:nW }, function(_, i){ var m = ws + i; return '<div class="' + (m === T + 1 ? 'now' : '') + '">M' + m + '</div>'; }).join('') + '</div></div>';
   h += '<div class="grow" style="min-height:46px;background:color-mix(in srgb, #F2A93B 7%, transparent)"><div class="glab" style="font-weight:700"><span class="gdia s" style="--c:#F2A93B"></span>Marcos de implantação (EI)</div><div class="gtrack" style="' + bgs + '">' +
-    EIS.filter(function(e){ return e.m >= ws - 1 && e.m <= we; }).map(function(e, i){ return '<div class="gdia" style="--c:' + EIC[e.s] + ';left:' + pos(e.m + 1) + '%;top:16px" title="' + e.id + ' · ' + esc(e.n) + ' · M' + e.m + '"></div><span class="eil" style="left:' + pos(e.m + 1) + '%;top:' + (i % 2 ? 30 : 0) + 'px' + (e.m === 0 ? ';transform:none' : '') + '">' + e.id + '</span>'; }).join('') + td + '</div></div>';
+    EIS.filter(function(e){ return e.m >= ws - 1 && e.m <= we; }).map(function(e, i){ return '<div class="gdia" style="--c:' + EIC[e.s] + ';left:' + pos(e.m + 1) + '%;top:16px" title="' + e.id + ' · ' + esc(e.n) + ' · M' + e.m + '"></div><span class="eil" style="left:' + pos(e.m + 1) + '%;top:' + (i % 2 ? 30 : 0) + 'px' + (e.m === 0 ? ';transform:none' : (e.m >= N ? ';transform:translateX(-100%)' : '')) + '">' + e.id + '</span>'; }).join('') + td + '</div></div>';
   groups.forEach(function(g){
     var p = g.p, r = C[p.id + '|ALL'].real[T];
     var ms = Math.min.apply(null, g.dels.map(function(d){ return d.ms; })), me = Math.max.apply(null, g.dels.map(function(d){ return d.end; })), mE = Math.max.apply(null, g.dels.map(function(d){ return d.me; }));
@@ -1126,8 +1130,8 @@ function vScurve(){
   if (c){
     h += sPlot(c, 'tall', 'Curva S ' + fLab);
     var mx = 0, inc = [];
-    for (var m = 1; m <= 30; m++){ var dp = c.plan[m] - c.plan[m - 1], dr = m <= T ? c.real[m] - c.real[m - 1] : 0; inc.push([m, dp, dr]); mx = Math.max(mx, dp, dr); }
-    h += '<div class="dsec">Avanço mensal (p.p.) · previsto × realizado</div><div class="cols">' + inc.map(function(x){ return '<div class="col' + (x[0] === T ? ' now' : '') + '" title="M' + x[0] + ' · previsto ' + f1(x[1]) + ' p.p. · realizado ' + (x[0] <= T ? f1(x[2]) + ' p.p.' : '—') + '"><i class="p" style="height:' + (x[1] / mx * 100).toFixed(1) + '%"></i><i class="r" style="height:' + (x[2] / mx * 100).toFixed(1) + '%"></i></div>'; }).join('') + '</div><div class="colx"><span>M1</span><span>M10</span><span>M20</span><span>M30</span></div>';
+    for (var m = 1; m <= N; m++){ var dp = c.plan[m] - c.plan[m - 1], dr = m <= T ? c.real[m] - c.real[m - 1] : 0; inc.push([m, dp, dr]); mx = Math.max(mx, dp, dr); }
+    h += '<div class="dsec">Avanço mensal (p.p.) · previsto × realizado</div><div class="cols">' + inc.map(function(x){ return '<div class="col' + (x[0] === T ? ' now' : '') + '" title="M' + x[0] + ' · previsto ' + f1(x[1]) + ' p.p. · realizado ' + (x[0] <= T ? f1(x[2]) + ' p.p.' : '—') + '"><i class="p" style="height:' + (x[1] / mx * 100).toFixed(1) + '%"></i><i class="r" style="height:' + (x[2] / mx * 100).toFixed(1) + '%"></i></div>'; }).join('') + '</div><div class="colx"><span>M1</span><span>M8</span><span>M16</span><span>M24</span></div>';
   } else h += '<div class="muted" style="padding:80px 20px;text-align:center">Esta frente não tem atividades previstas nesta área. Escolha outra combinação.</div>';
   h += '</div><div class="s4" style="display:flex;flex-direction:column;gap:12px">';
   if (c){
@@ -1147,7 +1151,7 @@ function vScurve(){
   h += '<div class="card pad s4"><div class="chead"><h2 class="ct">Evolução por etapa</h2><span class="small muted">real / previsto</span></div><div>' + PH.map(function(p){
     var real = (p.b < T - 0.5 ? 1 : lin(T - (p.lag || 0), p.a, p.b)) * 100, plan = lin(T, p.a, p.b) * 100;
     return '<div class="lrow" style="padding:7px 0"><span class="tag" style="min-width:46px;justify-content:center">' + p.id + '</span><span class="trunc" style="width:150px;flex:none;font-size:12.5px" title="' + p.n + '">' + p.n + '</span><span class="hbar"><b style="width:' + real.toFixed(1) + '%;background:' + bcol(real, plan) + '"></b><u style="left:' + plan.toFixed(1) + '%"></u></span><span class="num" style="width:72px;flex:none;text-align:right;font-size:12px;font-weight:700;color:' + tcol(real, plan) + '">' + Math.round(real) + '% / ' + Math.round(plan) + '%</span></div>';
-  }).join('') + '</div><div class="dsec" style="margin-top:6px">Curva S por área</div><div class="mults" style="grid-template-columns:repeat(3,minmax(0,1fr))">' + AREAS.slice(1).map(function(a){
+  }).join('') + '</div><div class="dsec" style="margin-top:6px">Curva S por área</div><div class="mults" style="grid-template-columns:repeat(auto-fill,minmax(180px,1fr))">' + AREAS.slice(1).map(function(a){
     var cc = C[S.scF + '|' + a.id];
     return '<button class="mcard" style="--c:var(--brand-2);padding:8px" data-act="scA" data-arg="' + a.id + '" aria-pressed="' + (S.scA === a.id) + '"><span class="trunc small" style="font-weight:700">' + a.lab.split(' · ')[0] + '</span>' + miniPlot(cc) + '<b class="small num" style="color:' + (cc ? tcol(cc.real[T], cc.plan[T]) : 'var(--muted)') + '">' + (cc ? Math.round(cc.real[T]) + '% / ' + Math.round(cc.plan[T]) + '%' : '—') + '</b></button>';
   }).join('') + '</div></div></div>';
@@ -1163,7 +1167,7 @@ function vFin(){
   var bp = [0], br = [0], accP = 0, accR = 0;
   for (var t = 1; t <= N; t++){
     BILL.forEach(function(b){ if (b.m === t) accP += BAC * b.p / 100; if (b.pm === t && t <= T) accR += BAC * b.p / 100; });
-    if (t <= 30){ accP += BAC * MONTHLY_P / 100 / 30; if (t <= T) accR += BAC * MONTHLY_P / 100 / 30; }
+    accP += BAC * MONTHLY_P / 100 / N; if (t <= T) accR += BAC * MONTHLY_P / 100 / N;
     bp.push(accP); if (t <= T) br.push(accR);
   }
   var Y = function(v){ return 300 - v / 16 * 300; };
@@ -1184,18 +1188,18 @@ function vFin(){
   var seen = {};
   h += '<div class="card pad s6"><h2 class="ct">Cronograma de faturamento por marco</h2><div class="legs"><span class="leg"><i style="--c:var(--bp)"></i>Faturamento previsto (acumulado)</span><span class="leg"><i style="--c:var(--plan)"></i>Faturado</span></div>' +
     '<div class="plot" role="img" aria-label="Faturamento acumulado">' + bandsHTML() + '<svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path class="grid" d="' + gridOf(tk, 16) + '"/><path class="l-bp" d="' + step(bp) + '"/><path class="l-br" d="' + step(br) + '"/></svg>' + axes(tk, 16, fmtM) +
-    BILL.map(function(b){ var off = seen[b.m] ? 1 : 0; seen[b.m] = 1; return '<span style="position:absolute;left:' + (X(b.m) / 10).toFixed(2) + '%;top:' + (Y(bp[b.m]) / 3 - off * 7).toFixed(2) + '%;transform:translate(-50%,-130%);font-size:10px;font-weight:700;white-space:nowrap;color:' + (b.pm && b.pm <= T ? 'var(--plan)' : 'var(--muted)') + '">' + b.id.replace(' · Onda ', '·O') + '</span>'; }).join('') +
+    BILL.map(function(b){ var off = seen[b.m] ? 1 : 0; seen[b.m] = 1; return '<span style="position:absolute;left:' + (X(b.m) / 10).toFixed(2) + '%;top:' + (Y(bp[b.m]) / 3 - off * 7).toFixed(2) + '%;transform:translate(-50%,-130%);font-size:10px;font-weight:700;white-space:nowrap;color:' + (b.pm && b.pm <= T ? 'var(--plan)' : 'var(--muted)') + '">' + b.id.replace(' · Fasttrack', '·FT').replace(' · Tombamento', '·TB') + '</span>'; }).join('') +
     '<div class="today" style="left:' + tx + '%"><span>Hoje</span></div></div></div>';
   var mm = [], mxv = 0;
-  for (var m = 1; m <= 30; m++){ var a = (PVc[m] - PVc[m - 1]) * 1000, c2 = m <= T ? (ACc[m] - ACc[m - 1]) * 1000 : 0; mm.push([m, a, c2]); mxv = Math.max(mxv, a, c2); }
+  for (var m = 1; m <= N; m++){ var a = (PVc[m] - PVc[m - 1]) * 1000, c2 = m <= T ? (ACc[m] - ACc[m - 1]) * 1000 : 0; mm.push([m, a, c2]); mxv = Math.max(mxv, a, c2); }
   h += '<div class="card pad s12"><div class="chead"><h2 class="ct">Desembolso mensal · planejado × realizado (R$ mil)</h2><div class="legs"><span class="leg"><span class="dot" style="--c:color-mix(in srgb, var(--plan) 28%, transparent);border-radius:2px"></span>Planejado (PV mensal)</span><span class="leg"><span class="dot" style="--c:var(--plan);border-radius:2px"></span>Realizado (AC mensal)</span></div></div>' +
-    '<div class="cols" style="height:160px">' + mm.map(function(x){ return '<div class="col' + (x[0] === T ? ' now' : '') + '" title="M' + x[0] + ' · planejado R$ ' + Math.round(x[1]) + ' mil · realizado ' + (x[0] <= T ? 'R$ ' + Math.round(x[2]) + ' mil' : '—') + '"><i class="p" style="height:' + (x[1] / mxv * 100).toFixed(1) + '%"></i><i class="r2" style="height:' + (x[2] / mxv * 100).toFixed(1) + '%"></i></div>'; }).join('') + '</div><div class="colx"><span>M1</span><span>M6 · go-live piloto</span><span>M20 · aceite Onda 1</span><span>M30 · aceite Onda 2</span></div></div>';
+    '<div class="cols" style="height:160px">' + mm.map(function(x){ return '<div class="col' + (x[0] === T ? ' now' : '') + '" title="M' + x[0] + ' · planejado R$ ' + Math.round(x[1]) + ' mil · realizado ' + (x[0] <= T ? 'R$ ' + Math.round(x[2]) + ' mil' : '—') + '"><i class="p" style="height:' + (x[1] / mxv * 100).toFixed(1) + '%"></i><i class="r2" style="height:' + (x[2] / mxv * 100).toFixed(1) + '%"></i></div>'; }).join('') + '</div><div class="colx"><span>M1</span><span>M9 · go-live piloto</span><span>M15 · aceite fasttrack</span><span>M23 · aceite tombamento</span></div></div>';
   h += '<div class="card pad s5"><h2 class="ct">Marcos de pagamento</h2><div>' + BILL.map(function(b){
-    var st = b.pm && b.pm <= T ? 'Pago' : (b.id === 'EI6 · Onda 1' ? 'A faturar' : 'Previsto');
+    var st = b.pm && b.pm <= T ? 'Pago' : (b.id === 'EI5' ? 'A faturar' : 'Previsto');
     var col = st === 'Pago' ? ['#DDF3E7','#0E5C38'] : (st === 'A faturar' ? ['#FFE9CC','#7A4B00'] : ['#E3E8F1','#33415C']);
     var when = b.pm && b.pm !== b.m ? 'previsto M' + b.m + ' · pago M' + b.pm : 'M' + b.m;
     return '<div class="lrow" style="padding:8px 0"><span class="tag" style="min-width:96px;justify-content:center">' + b.id + '</span><span style="flex:1;min-width:0;display:flex;flex-direction:column"><span class="trunc" style="font-size:13px;font-weight:600">' + b.n + '</span><span class="small muted">' + when + ' · ' + b.p + '% do contrato</span></span><b class="num" style="width:90px;text-align:right;font-size:13px">R$ ' + f1(BAC * b.p / 100, 2) + ' mi</b>' + pill(st, col) + '</div>';
-  }).join('') + '<div class="lrow" style="padding:8px 0"><span class="tag" style="min-width:96px;justify-content:center">Mensal</span><span style="flex:1;min-width:0;display:flex;flex-direction:column"><span class="trunc" style="font-size:13px;font-weight:600">Acompanhamento e pareceres (P3) · 30 parcelas</span><span class="small muted">' + T + ' de 30 parcelas pagas · ' + MONTHLY_P + '% do contrato</span></span><b class="num" style="width:90px;text-align:right;font-size:13px">R$ ' + f1(BAC * MONTHLY_P / 100, 2) + ' mi</b>' + pill('Em curso', ['#DCE8FF','#00338D']) + '</div></div></div>';
+  }).join('') + '<div class="lrow" style="padding:8px 0"><span class="tag" style="min-width:96px;justify-content:center">Mensal</span><span style="flex:1;min-width:0;display:flex;flex-direction:column"><span class="trunc" style="font-size:13px;font-weight:600">Acompanhamento e pareceres (P3) · ' + N + ' parcelas</span><span class="small muted">' + T + ' de ' + N + ' parcelas pagas · ' + MONTHLY_P + '% do contrato</span></span><b class="num" style="width:90px;text-align:right;font-size:13px">R$ ' + f1(BAC * MONTHLY_P / 100, 2) + ' mi</b>' + pill('Em curso', ['#DCE8FF','#00338D']) + '</div></div></div>';
   h += '<div class="card pad s7"><h2 class="ct">Indicadores por frente (EVM)</h2><div class="xs"><div style="min-width:640px"><div class="fr th"><div>Frente</div><div>BAC</div><div>PV</div><div>EV</div><div>AC</div><div>SPI</div><div>CPI</div></div>' +
     FIN.rows.map(function(r){ var spi = r.ev / r.pv, cpi = r.ev / r.ac; return '<div class="fr num"><div style="display:flex;align-items:center;gap:8px"><span class="dot" style="--c:' + r.p.c + '"></span><span class="trunc">' + r.p.id + ' · ' + r.p.short + '</span></div><div>' + f1(r.bac, 2) + '</div><div>' + f1(r.pv, 2) + '</div><div>' + f1(r.ev, 2) + '</div><div>' + f1(r.ac, 2) + '</div><div style="font-weight:700;color:' + ratioCol(spi) + '">' + f1(spi, 2) + '</div><div style="font-weight:700;color:' + ratioCol(cpi) + '">' + f1(cpi, 2) + '</div></div>'; }).join('') +
     '<div class="fr tot num"><div>Total do programa</div><div>' + f1(tot.bac, 2) + '</div><div>' + f1(tot.pv, 2) + '</div><div>' + f1(tot.ev, 2) + '</div><div>' + f1(tot.ac, 2) + '</div><div style="color:' + ratioCol(SPI) + '">' + f1(SPI, 2) + '</div><div style="color:' + ratioCol(CPI) + '">' + f1(CPI, 2) + '</div></div></div></div><span class="small muted">Valores em R$ mi. SPI = EV ÷ PV · CPI = EV ÷ AC. Abaixo de 0,95 em vermelho.</span></div>';
@@ -1274,7 +1278,7 @@ var IND = [
     f:'Requisitos operacionais conformes ÷ requisitos operacionais verificados × 100', v:86, meta:90,
     hist:[58,66,72,78,82,84,80,83,85,86], fonte:'Protocolos de verificação operacional (VO-03) por unidade', freq:'Mensal, por unidade', own:'PL',
     gat:'Abaixo de 85% em 2 ciclos seguidos: plano de ação no fórum tático',
-    nota:'Os desvios abertos se concentram nas 2 unidades da Onda 1 que ainda têm pendências no relatório de estabilização (VO-03/04).',
+    nota:'Os desvios abertos se concentram no piloto, que ainda tem pendências no relatório de estabilização (VO-03/04).',
     meio:[
       ['Processos formalizados','Processos do modelo com desenho aprovado.','Processos aprovados ÷ processos previstos',100,100],
       ['Papéis definidos','Papéis do modelo com responsabilidade aprovada.','Papéis com responsabilidade aprovada ÷ papéis mapeados',96,100],
@@ -1337,11 +1341,11 @@ var IND = [
     ] },
   { id:5, n:'Estabilidade operacional', full:'Estabilidade operacional da unidade',
     mede:'Se, após o go-live, a unidade mantém o modelo funcionando sem incidentes críticos, regressões ou dependência excessiva de suporte.',
-    f:'Unidade estável = 1 se todos os critérios críticos forem atendidos; 0 caso contrário. Consolidado: unidades estáveis ÷ unidades em operação', v:67, meta:67, plan:true, vt:'4 de 6', mt:'unidades estáveis · previsto para M15: 4 · meta: 6 de 6 em M20',
-    hist:[0,0,0,100,100,100,100,17,50,67], fonte:'Checklist de critérios críticos por unidade (VO-03) e gestão de chamados', freq:'Semanal no hypercare, depois mensal', own:'PL',
+    f:'Unidade estável = 1 se todos os critérios críticos forem atendidos; 0 caso contrário. Consolidado: unidades estáveis ÷ unidades em operação', v:50, meta:100, vt:'1 de 2', mt:'piloto e CSC em operação · meta: 2 de 2 no aceite do EI5 (M12)',
+    hist:[0,0,0,0,0,0,0,0,50,50], fonte:'Checklist de critérios críticos por unidade (VO-03) e gestão de chamados', freq:'Semanal no hypercare, depois mensal', own:'PL',
     gat:'Incidente crítico aberto há mais de 48 horas: acionar o comitê de crise',
-    nota:'Piloto e 3 unidades da Onda 1 já atendem todos os critérios. As unidades 5 e 6 ainda não demonstraram autonomia e têm itens abertos.',
-    units:[['Piloto',[1,1,1,1,1,1,1]],['Unidade 2',[1,1,1,1,1,1,1]],['Unidade 3',[1,1,1,1,1,1,1]],['Unidade 4',[1,1,1,1,1,1,1]],['Unidade 5',[1,1,0,1,1,0,1]],['Unidade 6',[1,1,1,0,1,0,0]]],
+    nota:'O CSC já atende todos os critérios. O piloto ainda não demonstrou autonomia, o que segura o aceite do EI5 previsto para M12.',
+    units:[['Piloto',[1,1,1,1,1,0,1]],['CSC',[1,1,1,1,1,1,1]]],
     ucrit:['Nenhum incidente crítico impeditivo','Processos críticos executados','Dados críticos conciliados','Ciclo operacional concluído','Usuários operando','Autonomia demonstrada','Pendências residuais com plano aprovado'],
     meio:[
       ['Cenários testados','Cenários de teste executados antes do go-live.','Cenários executados ÷ previstos',98,95],
@@ -1355,18 +1359,18 @@ var IND = [
     ] },
   { id:6, n:'Implantação efetiva do programa', full:'Implantação efetiva do programa',
     mede:'Se o modelo foi implantado, estabilizado e aceito no piloto, nas ondas, nas 12 unidades e no CSC aplicável.',
-    f:'Unidades estabilizadas e formalmente aceitas ÷ unidades previstas × 100. O denominador considera as 12 unidades; o CSC é tratado à parte se não for equivalente a uma unidade.', v:8, meta:8, plan:true, vt:'1 de 12', mt:'previsto para M15: 1 · meta: 12 de 12 em M30 · CSC à parte',
-    hist:[0,0,0,8,8,8,8,8,8,8], fonte:'Termos de aceite (EI5/EI6) e dossiês de prontidão', freq:'Por marco', own:'MC',
+    f:'Unidades estabilizadas e formalmente aceitas ÷ unidades previstas × 100. O denominador considera as 12 unidades; o CSC é tratado à parte se não for equivalente a uma unidade.', v:0, meta:8, att:95, vt:'0 de 12', mt:'previsto para M12: 1 (piloto) · meta: 12 de 12 em M24 · CSC à parte',
+    hist:[0,0,0,0,0,0,0,0,0,0], fonte:'Termos de aceite (EI5/EI6) e dossiês de prontidão', freq:'Por marco', own:'MC',
     gat:'Gate atrasado há mais de 30 dias: decisão no fórum executivo',
-    nota:'Piloto aceito (EI5). A próxima conversão é o aceite das 5 unidades da Onda 1, previsto para M20.',
+    nota:'O aceite do piloto (EI5) vence em M12 e depende da autonomia demonstrada. Depois vêm o fasttrack (M15) e o tombamento das 10 unidades (M23).',
     meio:[
-      ['Unidades mobilizadas','Unidades com equipe local e ponto focal definidos.','Unidades mobilizadas ÷ previstas',100,100,'7 de 7','previstas'],
-      ['Preparação local concluída','Unidades da onda prontas para o go-live.','Unidades prontas ÷ unidades da onda',100,100,'5 de 5','Onda 1'],
-      ['Go-lives realizados','Go-lives feitos conforme o plano.','Go-lives realizados ÷ previstos',100,100,'6 de 6','previstos'],
-      ['Gates aprovados','Gates aprovados conforme o programado.','Gates aprovados ÷ Gates programados',90,100,'9 de 10','programados'],
-      ['Estabilizações iniciadas','Unidades com go-live que já estão em estabilização.','Unidades em estabilização ÷ unidades com go-live',100,100,'5 de 5','pendentes'],
-      ['Evidências entregues','Evidências válidas para o aceite.','Evidências válidas ÷ evidências exigidas',91,100],
-      ['Aceites obtidos','Aceites formalizados conforme o plano.','Aceites formalizados ÷ aceites previstos',100,100,'1 de 1','previsto'],
+      ['Unidades mobilizadas','Unidades com equipe local e ponto focal definidos.','Unidades mobilizadas ÷ previstas',100,100,'2 de 2','piloto e fasttrack'],
+      ['Preparação local concluída','Unidades da onda prontas para o go-live.','Unidades prontas ÷ unidades da onda',100,100,'70%','fasttrack · previsto 70%'],
+      ['Go-lives realizados','Go-lives feitos conforme o plano.','Go-lives realizados ÷ previstos',100,100,'1 de 1','piloto + CSC'],
+      ['Gates aprovados','Gates aprovados conforme o programado.','Gates aprovados ÷ Gates programados',86,100,'6 de 7','programados'],
+      ['Estabilizações iniciadas','Unidades com go-live que já estão em estabilização.','Unidades em estabilização ÷ unidades com go-live',100,100,'1 de 1','piloto'],
+      ['Evidências entregues','Evidências válidas para o aceite.','Evidências válidas ÷ evidências exigidas',88,100],
+      ['Aceites obtidos','Aceites formalizados conforme o plano.','Aceites formalizados ÷ aceites previstos',0,100,'0 de 1','EI5 em M12'],
       ['Pendências residuais tratadas','Pendências residuais com tratamento aprovado.','Pendências com tratamento aprovado ÷ pendências abertas',80,100]
     ] }
 ];
@@ -1386,7 +1390,7 @@ function fimExtra(f){
   return '';
 }
 function attOf(v, meta){ return Math.max(0, Math.min(100, meta ? v / meta * 100 : 100)); }
-function indAtt(f){ return f.plan ? 100 : attOf(f.v, f.meta); }
+function indAtt(f){ return f.att != null ? f.att : (f.plan ? 100 : attOf(f.v, f.meta)); }
 function stOf(a, plan){ return a >= 100 ? [plan ? 'No plano' : 'No alvo', 'var(--good)', '#E3F6E8', '#1B7F3B'] : (a >= 92 ? ['Atenção', 'var(--warn)', '#FFF1DC', '#9A5B00'] : ['Abaixo da meta', 'var(--bad)', '#FDE7EA', '#C4213A']); }
 function meioAvg(f){ var s = 0; f.meio.forEach(function(m){ s += attOf(m[3], m[4]); }); return s / f.meio.length; }
 function mText(m){ return m[5] ? m[5] : m[3] + '%'; }
